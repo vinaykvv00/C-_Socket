@@ -1,0 +1,20 @@
+# Visual Studio cache
+.vs/
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# Build output
+Debug/
+Release/
+x64/
+*.obj
+*.pch
+*.exe
+*.dll
+*.log
+*.tlog
+
+# User-specific
+*.user
+*.suo
